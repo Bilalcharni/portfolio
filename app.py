@@ -237,7 +237,7 @@ def steal(done_cb=None):
 
 BG, FG, MUT, ACC = "#0b0f14", "#d7dde5", "#6f7b8a", "#3ddc84"
 MONO = ("Consolas", 10)
-CV_URL = "https://enmahell.github.io/portfolio/CV/CV_Bilal_Charni.pdf"
+CV_URL = "https://bilalcharni.github.io/portfolio/CV/CV_Bilal_Charni.pdf"
 
 
 class App:
